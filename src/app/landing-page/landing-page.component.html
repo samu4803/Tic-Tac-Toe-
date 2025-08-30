@@ -1,0 +1,25 @@
+<main>
+    <div class="landingPage" id="landingPage">
+        <h1>Tic-Tac-Toe</h1>
+        <div class="buttons">
+            <button class="robot" (click)="playingWith(true)">🤖 Robot</button>
+            <button class="player"(click)="playingWith(false)" >👱🏻‍♂️ Player</button>
+        </div>
+    </div>
+    <div class="choosePlayer" id="choosePlayer">
+        <p>X or O :</p>
+        <div class="insertPlayerName" id="insertPlayerName">
+            <form action="">
+                <label for="">Player1</label>
+                <input [(ngModel)]="player1Name" type="text" name="text1" id="player1Name">
+                <label for="">Player2</label>
+                <input #player2 type="text" name="text2" id="player2Name">
+            </form>
+        </div>
+        <div class="buttons">
+            <button class="player1" (click)="playerSelection(true)">  Player1</button>
+            <button class="player2" (click)="playerSelection(false)">  Player2</button>
+        </div>
+    </div>
+</main>
+<app-game [isRobot]="loadRobot" [isPlayer1]="isPlayer1" *ngIf="loadGame==true"></app-game>
