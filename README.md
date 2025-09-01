@@ -1,59 +1,23 @@
-# Game
+# Tic Tac Toe
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.13.
+  This is a second semester project which is made using Angular version 19.2.13. It is a simple game where one or two users play the game of tic tac toe but the twist is that insted of using mouse or keyboard to play the game, they use their hand gesture to play the game. It uses tensorflow pretrained model Hand Pose Detection model to detect how a user has held their hand based on which the block in the tic tac toe is selected.
 
-## Development server
+## How to play the game
 
-To start a local development server, run:
+- Copy the `src` folder into an angular project
+- Import all packages mentioned in the package.json file
+- Run the command ```ng serve``` to run the program.
+- Select the mode in which you want to play (Robor or Person)
+- The webCam will turn on and its preview is present on the top left side of the project
+- Make one of the hand poses given below to play the game
+- Initially center box is selected
+- The selected box will have green border around it
+- To confirm the selected box and mark it hold the hand diagonally for 3s which is indicated by purple border
 
-```bash
-ng serve
-```
+## Hand Poses (Left or Right)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Index finger pointing up ( to select Top block from the current selectd box )
+- Index finger pointing right ( to select Right block from the current selectd box )
+- INdex finger pointing left ( to select Left block from the current selectd box )
+- Index finger pointing down ( to select Bottom block from the current selectd box )
+- Index finger pointing any diagonal ( To confirm the selected box )
